@@ -1,0 +1,2 @@
+name,sku,category,unit_label,price,old_price,stock,low_stock_threshold,badge,image_url,active
+Sample oats,,Pantry,500 g,149,179,20,5,EVERYDAY PICK,https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=700&q=80,true

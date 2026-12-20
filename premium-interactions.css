@@ -1,0 +1,31 @@
+:root{--scroll-track:#f5f4f2;--scroll-thumb:#c4cad0;--scroll-thumb-hover:#878c8f}
+html{scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:var(--scroll-thumb) var(--scroll-track)}
+body{overflow-y:scroll}
+::-webkit-scrollbar{width:9px;height:9px}
+::-webkit-scrollbar-track{background:var(--scroll-track)}
+::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border:2px solid var(--scroll-track);border-radius:8px}
+::-webkit-scrollbar-thumb:hover{background:var(--scroll-thumb-hover)}
+button,.button{transform:none!important;transition:background-color .16s ease,color .16s ease,border-color .16s ease,opacity .16s ease!important}
+button:active,.button:active{transform:scale(.975)!important;transition:transform .08s ease!important}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #878c8f;outline-offset:3px}
+/* Clearer default reading sizes while keeping the original restrained palette. */
+body{font-size:15px}
+.topline{font-size:11px}
+.nav>a{font-size:12px}
+.search input{font-size:14px}
+.location small{font-size:9px}.location strong{font-size:12px}
+.bag-button{font-size:13px}
+.eyebrow{font-size:10px}
+.hero-copy>p,.promo p{font-size:14px;line-height:1.7}
+.benefits b{font-size:12px}.benefits small{font-size:10px}
+.section-head h2,.newsletter h2{font-size:32px}
+.text-link{font-size:12px}
+.aisle>span b{font-size:16px}.aisle>span small{font-size:11px}
+.filters button,.sort select{font-size:12px}
+.results{font-size:11px}
+.badge{font-size:9px}
+.category{font-size:10px}.name{font-size:15px}.quantity{font-size:12px}.price{font-size:14px}.old{font-size:11px}
+.newsletter p{font-size:12px}.newsletter input{font-size:13px}.newsletter form small{font-size:10px}
+.footer-main>div{font-size:12px}.footer-main>div>b{font-size:13px}.footer-bottom{font-size:10px}
+.cart-row strong{font-size:13px}.cart-row small{font-size:11px}.cart-row b{font-size:12px}.cart-total>span{font-size:14px}.cart-total>small{font-size:11px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
